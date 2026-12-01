@@ -13,7 +13,11 @@ Ngày dương chữ lớn · Ngày âm ngay bên dưới · Ngày lễ · Giỗ 
 
 <!-- Thêm ảnh chụp màn hình vào thư mục docs/ rồi bỏ comment dòng dưới -->
 <!-- ![Giao diện Âm Lịch](docs/screenshot-dark.png) -->
-
+[Giao diện Âm Lịch](docs/1.png)
+[Giao diện nhắc nhở](docs/2.png)
+[Giao diện Giỗ/sinh nhật](docs/3.png)
+[Giao diện Hiển thị Windows](docs/4.png)
+[RAM](docs/5.png)
 </div>
 
 ---
