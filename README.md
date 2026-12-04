@@ -21,7 +21,8 @@ Ngày dương chữ lớn · Ngày âm ngay bên dưới · Ngày lễ · Giỗ 
 </div>
 
 ---
-<img width="1167" height="821" alt="image" src="https://github.com/user-attachments/assets/6a8975e1-eedc-49b5-b606-a9727663698d" />
+
+<img width="1167" height="821" alt="image" src="https://github.com/user-attachments/assets/65dca201-1a6a-4f0a-9aec-14d4bc07322c" />
 
 
 ## ✨ Giới thiệu
