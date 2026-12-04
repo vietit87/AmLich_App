@@ -8,7 +8,7 @@ Ngày dương chữ lớn · Ngày âm ngay bên dưới · Ngày lễ · Giỗ 
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Portable](https://img.shields.io/badge/portable-1%20file%20exe-2ea44f)
-![Version](https://img.shields.io/badge/version-1.0.3-blue)
+![Version](https://img.shields.io/badge/version-1.0.6-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)
 
 <!-- Thêm ảnh chụp màn hình vào thư mục docs/ rồi bỏ comment dòng dưới -->
